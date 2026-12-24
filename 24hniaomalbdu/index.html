@@ -1,0 +1,680 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>24h尿malb_尿微量白蛋白检测_尿白蛋白肌酐比</title>
+<meta name="description" content="24h尿malb科普官网，详解尿微量白蛋白检测意义、留取流程、参考范围与肾损伤早期筛查、糖尿病肾病评估。">
+<link rel="canonical" href="https://www.malb24h.cn/">
+<meta name="theme-color" content="#0f4c5c">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "24h尿malb",
+  "url": "https://www.malb24h.cn/",
+  "description": "24h尿malb科普官网，详解尿微量白蛋白检测意义、留取流程、参考范围与肾损伤早期筛查、糖尿病肾病评估。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "24h尿malb",
+    "url": "https://www.malb24h.cn/"
+  }
+}
+</script>
+<style>
+:root{
+  --primary:#0f4c5c;
+  --primary-2:#136f7a;
+  --accent:#e36414;
+  --accent-soft:#fdeee2;
+  --ink:#1d2b33;
+  --ink-2:#4a5b64;
+  --line:#dbe5e8;
+  --bg:#f5fafb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,76,92,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em}
+h1{font-size:clamp(1.6rem,1.2rem + 2vw,2.6rem)}
+h2{font-size:clamp(1.32rem,1.1rem + 1vw,1.85rem)}
+h3{font-size:clamp(1.05rem,.98rem + .4vw,1.22rem)}
+p{margin:0 0 1em}
+ul{padding-left:1.2em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-weight:800;font-size:clamp(1.05rem,1rem + .5vw,1.35rem);
+  color:var(--primary);letter-spacing:.02em;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:.7em;height:.7em;border-radius:50%;
+  background:linear-gradient(135deg,var(--primary-2),var(--accent));
+  display:inline-block;flex:0 0 auto;
+}
+.nav-toggle{
+  display:none;background:var(--primary);color:#fff;border:0;
+  padding:.5rem .85rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+}
+.nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.nav ul a{
+  display:inline-block;padding:.45rem .7rem;border-radius:9px;
+  color:var(--ink-2);font-size:.95rem;
+}
+.nav ul a:hover,.nav ul a:focus-visible{background:var(--accent-soft);color:var(--primary);text-decoration:none}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(60% 80% at 88% 10%,rgba(227,100,20,.16),transparent 70%),
+    radial-gradient(55% 70% at 8% 0%,rgba(19,111,122,.22),transparent 68%),
+    #eef7f8;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.2rem,3vw,3rem);
+  align-items:center;padding:clamp(2rem,5vw,4.2rem) 0;
+}
+.hero .kicker{
+  display:inline-block;background:var(--primary);color:#fff;
+  font-size:.82rem;padding:.25rem .7rem;border-radius:999px;margin-bottom:.9rem;
+}
+.hero p.lead{color:var(--ink-2);font-size:1.05rem;max-width:42em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:999px;
+  font-weight:600;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease,color .18s ease;
+}
+.btn-primary{background:var(--primary);color:#fff}
+.btn-primary:hover{background:var(--primary-2);transform:translateY(-2px);box-shadow:var(--shadow);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--primary);border-color:var(--primary)}
+.btn-ghost:hover{background:var(--accent-soft);transform:translateY(-2px);text-decoration:none}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.6rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.8rem .9rem}
+.stat b{display:block;color:var(--primary);font-size:1.2rem;line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-2)}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,4rem) 0}
+.sec-head{max-width:52em;margin-bottom:1.8rem}
+.sec-head .eyebrow{
+  color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.12em;
+  text-transform:uppercase;display:block;margin-bottom:.35rem;
+}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(1rem,2.4vw,2rem)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2.2vw,1.6rem)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.35rem;box-shadow:0 2px 10px rgba(15,76,92,.04);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfd7dc}
+.card h3{color:var(--primary)}
+.card p:last-child{margin-bottom:0}
+.card .tag{
+  display:inline-block;font-size:.75rem;background:var(--accent-soft);color:var(--accent);
+  border-radius:6px;padding:.1rem .5rem;margin-bottom:.7rem;font-weight:600;
+}
+.card-dark{background:var(--primary);color:#eaf4f6;border-color:transparent}
+.card-dark h3{color:#fff}
+.card-dark p{color:#cfe4e8}
+
+/* procedure */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem;position:relative}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;top:-.75rem;left:1rem;
+  width:1.9rem;height:1.9rem;border-radius:50%;
+  background:var(--accent);color:#fff;display:grid;place-items:center;
+  font-weight:700;font-size:.9rem;
+}
+.step h3{margin-top:.5rem;font-size:1rem}
+.step p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;cursor:pointer;font-size:.9rem;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover{border-color:var(--primary-2);color:var(--primary)}
+.chip[aria-pressed="true"]{background:var(--primary);color:#fff;border-color:var(--primary)}
+.search{
+  display:flex;gap:.5rem;margin-left:auto;
+}
+.search input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;
+  font-size:.92rem;min-width:14rem;background:#fff;color:var(--ink);
+}
+.search input:focus{border-color:var(--primary-2);outline:3px solid rgba(19,111,122,.2)}
+.empty{display:none;color:var(--ink-2);text-align:center;padding:1.6rem;border:1px dashed var(--line);border-radius:14px}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;background:none;border:0;text-align:left;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:600;color:var(--primary);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q span.ico{color:var(--accent);font-size:1.2rem;transition:transform .2s ease;flex:0 0 auto}
+.faq-item.open .faq-q span.ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem}
+.faq-a p{padding-bottom:1rem;margin:0;color:var(--ink-2);font-size:.96rem}
+.faq-item.open .faq-a{max-height:20rem}
+
+/* interaction bar */
+.actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.3rem}
+.act{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  border-radius:999px;padding:.5rem 1rem;font-size:.9rem;cursor:pointer;
+  transition:all .18s ease;
+}
+.act:hover{border-color:var(--primary-2);color:var(--primary);transform:translateY(-2px)}
+.act[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:600}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:6vh;transform:translate(-50%,20px);
+  background:var(--primary);color:#fff;padding:.62rem 1.15rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:99;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+#top-btn{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:80;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--primary);color:#fff;font-size:1.15rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s ease;
+}
+#top-btn.show{opacity:1;pointer-events:auto}
+#top-btn:hover{background:var(--primary-2);transform:translateY(-3px)}
+
+/* footer */
+footer.site{background:#0c3744;color:#c8dde2;padding:2.6rem 0 1.6rem;margin-top:1rem}
+footer.site a{color:#9ecdd6}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:.35rem;font-size:.92rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;font-size:.85rem;color:#8fb4bd;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* media queries */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav ul{
+    display:none;position:absolute;left:4vw;right:4vw;top:100%;
+    flex-direction:column;background:#fff;border:1px solid var(--line);
+    border-radius:14px;box-shadow:var(--shadow);padding:.6rem;gap:.1rem;
+  }
+  .nav ul.open{display:flex}
+  .nav ul a{display:block;padding:.65rem .8rem}
+  header.site .nav{position:relative}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .grid-2,.grid-3,.steps{grid-template-columns:1fr}
+  .search{margin-left:0;width:100%}
+  .search input{flex:1;min-width:0}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top">24h尿malb</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">菜单</button>
+    <nav aria-label="主导航">
+      <ul id="navList">
+        <li><a href="#what">什么是24h尿malb</a></li>
+        <li><a href="#meaning">检测意义</a></li>
+        <li><a href="#procedure">留尿流程</a></li>
+        <li><a href="#range">参考范围</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">预约咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker">肾脏早期损伤筛查</span>
+      <h1 id="hero-title">24h尿malb：读懂尿微量白蛋白，把握肾脏健康的早期信号</h1>
+      <p class="lead">24h尿malb，即24小时尿微量白蛋白定量检测，是评估肾小球滤过屏障完整性、发现早期肾脏损伤的重要指标。相比一次随机尿样的波动，完整收集24小时尿液能更稳定地反映全天白蛋白的排泄水平，常与尿白蛋白肌酐比、尿常规、肾功能检查配合使用。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#procedure">查看留尿流程</a>
+        <a class="btn btn-ghost" href="#range">对照参考范围</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>24h</b><span>完整收集周期</span></div>
+        <div class="stat"><b>30mg</b><span>常见参考上限</span></div>
+        <div class="stat"><b>早期</b><span>损伤发现窗口</span></div>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=70" alt="检验人员在实验室对尿液样本进行尿微量白蛋白检测" loading="lazy" width="900" height="600">
+    </figure>
+  </div>
+</section>
+
+<section id="what" aria-labelledby="what-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">基础认知</span>
+      <h2 id="what-title">24h尿malb究竟是什么</h2>
+      <p>白蛋白是血浆中含量最高的蛋白质，正常情况下绝大部分被肾小球滤过屏障阻挡。当滤过膜电荷屏障或机械屏障受损，少量白蛋白会漏入尿液，形成微量白蛋白尿。24h尿malb以全天总排泄量记录这一过程，避免单次尿浓缩程度带来的偏差。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <span class="tag">指标本质</span>
+        <h3>定量而非定性</h3>
+        <p>尿常规试纸常为半定量筛查，24h尿malb则报告具体的排出毫克数，便于纵向比较变化趋势，也便于医生判断干预是否有效。数值的连续跟踪，比单次结果更有参考价值。</p>
+      </article>
+      <article class="card">
+        <span class="tag">检测方式</span>
+        <h3>免疫法精确测定</h3>
+        <p>实验室多采用免疫比浊法测定尿液中白蛋白浓度，再结合24小时尿总量计算每日排泄量。样本需冷藏保存并及时送检，标本完整是结果可靠的前提。</p>
+      </article>
+      <article class="card">
+        <span class="tag">互补指标</span>
+        <h3>与尿白蛋白肌酐比并行</h3>
+        <p>尿白蛋白肌酐比（ACR）可替代部分场景的单次筛查，24h尿malb则在需要精确评价全天排泄量时更有优势，两者结合使用，可显著降低误判率。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="meaning" aria-labelledby="meaning-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">临床价值</span>
+      <h2 id="meaning-title">为什么24h尿malb值得被重视</h2>
+      <p>肾脏损伤在早期往往没有明显症状，血肌酐大多数时候仍处在正常区间。24h尿malb的价值，是在结构损伤已经发生、功能尚未明显下降的阶段给出提示。</p>
+    </div>
+    <div class="grid-2">
+      <article class="card">
+        <h3>糖尿病肾病早筛</h3>
+        <p>长期血糖偏高可损伤肾小球滤过膜。24h尿malb持续升高，常被视作糖尿病肾病的早期标志物之一，有助于在微量白蛋白尿阶段启动生活方式与药物干预，延缓进展。</p>
+      </article>
+      <article class="card">
+        <h3>高血压肾损害评估</h3>
+        <p>血压控制不佳会增加肾小球内压力。定期检测24h尿malb，可以反映肾脏承受的血流动力学压力，为降压方案调整提供侧面依据。</p>
+      </article>
+      <article class="card">
+        <h3>代谢与生活方式关联</h3>
+        <p>肥胖、高嘌呤饮食、长期熬夜、久坐等因素可能共同作用于肾脏。检测结果配合体重、血压、血糖记录，能帮助检视个人风险组合。</p>
+      </article>
+      <article class="card card-dark">
+        <h3>复查与随访的意义</h3>
+        <p>单次轻度升高并不等于确诊，感染、剧烈运动、发热、月经期都可能造成一过性升高。通常建议间隔数周复查，结合24h尿malb的动态变化判断是否真实异常。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="procedure" aria-labelledby="procedure-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">操作指南</span>
+      <h2 id="procedure-title">24h尿malb标本留取四步法</h2>
+      <p>标本完整度直接决定24h尿malb结果的准确性。以下流程适用于居家留尿，容器与防腐要求以检验机构告知为准。</p>
+    </div>
+    <div class="steps">
+      <article class="step">
+        <h3>选定起始时间</h3>
+        <p>建议清晨排尿后开始计时，例如上午7点排出膀胱内尿液丢弃，此时开始收集。</p>
+      </article>
+      <article class="step">
+        <h3>全程收集不漏</h3>
+        <p>此后24小时内每次尿液均排入专用容器，包括夜间起夜，避免遗漏或混入其他液体。</p>
+      </article>
+      <article class="step">
+        <h3>冷藏并记录总量</h3>
+        <p>容器置于阴凉处或冷藏，收集结束后准确记录尿液总量，供实验室换算。</p>
+      </article>
+      <article class="step">
+        <h3>混合后取样送检</h3>
+        <p>将尿液充分混匀，取适量样本按约定时间送达，低温运输可减少成分降解。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="range" aria-labelledby="range-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">结果解读</span>
+      <h2 id="range-title">24h尿malb参考范围与常见影响因素</h2>
+      <p>参考区间因检测方法与实验室不同略有差异，以下为常见区间，具体请以报告单标注为准。点击标签可筛选对应说明。</p>
+    </div>
+
+    <div class="toolbar" role="group" aria-label="结果筛选">
+      <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+      <button class="chip" data-filter="normal" aria-pressed="false">参考范围内</button>
+      <button class="chip" data-filter="high" aria-pressed="false">轻度升高</button>
+      <button class="chip" data-filter="factor" aria-pressed="false">影响因素</button>
+      <div class="search">
+        <input type="search" id="searchInput" placeholder="搜索：运动、感染、白蛋白…" aria-label="搜索说明条目">
+      </div>
+    </div>
+
+    <div class="grid-3" id="rangeList">
+      <article class="card" data-cat="normal">
+        <span class="tag">正常</span>
+        <h3>常见上限 30 mg/24h</h3>
+        <p>多数实验室将低于30mg/24h视为参考范围内。不同年龄、体重与妊娠状态人群的参考区间可能存在调整，报告单标注最具参考意义。</p>
+      </article>
+      <article class="card" data-cat="high">
+        <span class="tag">偏低</span>
+        <h3>30–300 mg/24h 区间</h3>
+        <p>处于该区间通常提示微量白蛋白排泄增加，需要排除一过性因素后复查确认，并与血糖、血压控制情况一并评估。</p>
+      </article>
+      <article class="card" data-cat="high">
+        <span class="tag">偏高</span>
+        <h3>超过 300 mg/24h</h3>
+        <p>明显升高时需关注滤过屏障受损程度，建议结合尿常规、血肌酐与肾脏影像检查，由专科医生综合判断。</p>
+      </article>
+      <article class="card" data-cat="factor">
+        <span class="tag">运动</span>
+        <h3>剧烈运动后一过性升高</h3>
+        <p>留尿前一天应避免长跑、力量训练等高强度活动，以免24h尿malb出现短暂波动而被误读。</p>
+      </article>
+      <article class="card" data-cat="factor">
+        <span class="tag">感染</span>
+        <h3>发热与泌尿感染</h3>
+        <p>体温升高、泌尿系统感染期间白蛋白排泄可增加，建议在身体状况平稳后再行检测。</p>
+      </article>
+      <article class="card" data-cat="factor">
+        <span class="tag">饮食</span>
+        <h3>高蛋白饮食与饮酒</h3>
+        <p>检测前几日保持日常饮食即可，不必刻意大量补充蛋白粉，过度限制或集中摄入都可能影响判断。</p>
+      </article>
+      <article class="card" data-cat="factor">
+        <span class="tag">时机</span>
+        <h3>月经期与妊娠</h3>
+        <p>月经期间样本易受污染，建议避开；妊娠期生理性变化较多，结果解读需结合产科评估。</p>
+      </article>
+      <article class="card" data-cat="normal">
+        <span class="tag">复测</span>
+        <h3>建议间隔复查</h3>
+        <p>若首次结果接近边界，可间隔2至4周再次留取24h尿malb，两次以上结果的方向一致性更有说服力。</p>
+      </article>
+      <article class="card" data-cat="normal">
+        <span class="tag">配合</span>
+        <h3>同步记录血压与血糖</h3>
+        <p>检测当天记录静息血压、空腹血糖与体重，便于医生将24h尿malb与代谢指标对应解读。</p>
+      </article>
+    </div>
+    <p class="empty" id="emptyHint">没有匹配的条目，请更换关键词或选择“全部”。</p>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">答疑</span>
+      <h2 id="faq-title">24h尿malb常见问题</h2>
+    </div>
+    <div class="faq" id="faq">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">24h尿malb可以只留白天吗？<span class="ico">+</span></button>
+        <div class="faq-a"><p>不建议。夜间与白天的白蛋白排泄节律不同，只留部分时段会低估或高估全天排泄量，结果难以与其他检查对照。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">中途漏掉一次尿怎么办？<span class="ico">+</span></button>
+        <div class="faq-a"><p>应如实告知检验人员，必要时重新收集。不要用其他时间的尿液补足，否则会破坏24h尿malb的完整性与可比性。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">结果一次升高就是肾病吗？<span class="ico">+</span></button>
+        <div class="faq-a"><p>不一定。运动、发热、感染、明显高蛋白饮食都可能造成短暂升高。通常需要复查并结合其他肾脏指标综合判断。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">与尿白蛋白肌酐比有什么区别？<span class="ico">+</span></button>
+        <div class="faq-a"><p>尿白蛋白肌酐比使用单次尿样并经肌酐校正，操作简便；24h尿malb反映全天绝对排泄量，两者在多场景下互补使用。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">检测前需要空腹吗？<span class="ico">+</span></button>
+        <div class="faq-a"><p>24h尿malb本身不要求空腹，但若同日进行血糖、血脂等检测，需按相应项目的要求准备。留尿期间保持正常饮水即可。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" aria-labelledby="contact-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">互动与预约</span>
+      <h2 id="contact-title">获取留尿提醒与结果解读支持</h2>
+      <p>把本文收藏起来，留尿当天对照步骤检查；也可以复制链接发给家人，共同关注24h尿malb复查安排。</p>
+    </div>
+    <div class="actions">
+      <button class="act" id="likeBtn" aria-pressed="false">👍 有用 <b id="likeCount">128</b></button>
+      <button class="act" id="favBtn" aria-pressed="false">☆ 收藏本文</button>
+      <button class="act" id="copyBtn">🔗 复制链接</button>
+      <button class="act" id="shareBtn">📤 分享给家人</button>
+      <a class="act" href="#procedure">📋 查看留尿流程</a>
+    </div>
+    <div class="grid-2" style="margin-top:1.6rem">
+      <article class="card">
+        <h3>留尿前提醒清单</h3>
+        <p>检测前一天避免剧烈运动与大量饮酒；备好清洁带刻度容器；设定开始与结束时间；留取结束后尽快送检。清单对照一遍，可减少常见操作失误。</p>
+      </article>
+      <article class="card">
+        <h3>结果异常时的下一步</h3>
+        <p>先排除一过性因素并按建议复查，携带两次以上24h尿malb报告、血压与血糖记录，与肾内科或内分泌科医生讨论是否需要进一步检查。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>24h尿malb</h3>
+        <p>专注尿微量白蛋白与尿白蛋白肌酐比相关科普，帮助公众理解24h尿malb的检测流程、参考范围与复查要点。内容仅用于健康科普，不替代医生面诊。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#what">24h尿malb简介</a></li>
+          <li><a href="#meaning">检测意义</a></li>
+          <li><a href="#procedure">留尿流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关指标</h3>
+        <ul>
+          <li><a href="#range">尿微量白蛋白参考值</a></li>
+          <li><a href="#range">尿白蛋白肌酐比</a></li>
+          <li><a href="#range">糖尿病肾病筛查</a></li>
+          <li><a href="#contact">复查提醒</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 24h尿malb 科普站</span>
+      <span>健康科普内容，请以医疗机构检验报告与医生意见为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="top-btn" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var navList=document.getElementById('navList');
+  navToggle.addEventListener('click',function(){
+    var open=navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navList.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.closest('.faq-item');
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // 筛选 + 搜索
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#rangeList .card');
+  var input=document.getElementById('searchInput');
+  var emptyHint=document.getElementById('emptyHint');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=(input.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var text=card.textContent.toLowerCase();
+      var okCat=(currentFilter==='all')||(cat===currentFilter);
+      var okKw=(!kw)||text.indexOf(kw)>-1;
+      var show=okCat&&okKw;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyHint.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  input.addEventListener('input',applyFilter);
+
+  // 点赞
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    likeCount.textContent=liked?129:128;
+    likeBtn.firstChild.textContent=liked?'👍 已赞 ':'👍 有用 ';
+  });
+
+  // 收藏
+  var favBtn=document.getElementById('favBtn');
+  var faved=false;
+  favBtn.addEventListener('click',function(){
+    faved=!faved;
+    favBtn.setAttribute('aria-pressed',faved?'true':'false');
+    favBtn.textContent=faved?'★ 已收藏':'☆ 收藏本文';
+    showToast(faved?'已收藏本文，便于复查时对照':'已取消收藏');
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');},function(){showToast('复制失败，请手动复制地址栏');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制');}
+      catch(e){showToast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.share){
+      navigator.share({title:document.title,url:url}).catch(function(){showToast('分享已取消');});
+    }else{
+      showToast('可复制链接后发送给家人：'+url.slice(0,42)+'…');
+    }
+  });
+
+  // 回到顶部
+  var topBtn=document.getElementById('top-btn');
+  window.addEventListener('scroll',function(){
+    topBtn.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
